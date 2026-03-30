@@ -1,0 +1,12 @@
+# Dependências
+node_modules/
+
+# Variáveis de Ambiente (NUNCA commitar!)
+.env
+
+# Logs
+*.log
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
